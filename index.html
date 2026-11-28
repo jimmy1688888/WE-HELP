@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeHelp 軟體工程師訓練營申請</title>
+  <!-- 使用相對路徑，確保部署至 GitHub Pages 時能正確載入 -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>黃偉翔</h1>
+        <p class="subtitle">WeHelp 第九屆全端工程師訓練營｜申請書</p>
+      </div>
+      <nav class="header-actions" aria-label="頁面工具列">
+        <a href="https://github.com/jimmy1688888/WE-HELP" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          GitHub
+        </a>
+        <!-- 純 CSS 深色模式：勾選隱藏的 checkbox，透過 :has() 切換色彩變數 -->
+        <label class="btn btn-primary theme-toggle">
+          <input type="checkbox" id="theme-toggle" class="visually-hidden">
+          <span class="theme-label-dark">深色模式</span>
+          <span class="theme-label-light">淺色模式</span>
+        </label>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-banner">
+      <h2>專案願景：打造「文件結構化平台」的全端與 AI 轉職之路</h2>
+      <p>
+        觀察到企業在處理合約、報表等非結構化文件時耗費大量人力，我期望透過 WeHelp 高強度的實作訓練，先建立穩固的前後端與雲端系統架構（MVP 1.0），未來進一步整合版面解析與 AI 技術，成為具備完整產品開發能力的工程師。
+      </p>
+    </section>
+
+    <!-- 使用原生 <details>/<summary> 實現折疊面板，不需 JavaScript -->
+    <section class="qa-section" aria-label="申請問答列表">
+      <!-- 問題 1 -->
+      <details class="accordion-item" open>
+        <summary class="accordion-trigger">
+          <span>1. 個人簡介和申請動機</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p><strong>【背景與轉職契機】</strong>在此簡述你的學經歷背景，以及為何決定投入軟體工程領域。</p>
+          <p><strong>【為何選擇 WeHelp】</strong>說明你認同「非手把手教學、培養自主找答案能力」的訓練模式，並結合你想開發「文件結構化平台」的具體產品目標，展現明確的學習動機。</p>
+        </div>
+      </details>
+
+      <!-- 問題 2 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>2. 曾經學過哪些軟體工程相關技術？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>網頁前端基礎：</strong>學習 HTML5 語意化標籤、CSS3 Flexbox/Grid 響應式排版，以及原生 JavaScript DOM 操作。</li>
+            <li><strong>版本控制工具：</strong>熟悉 Git 基礎指令（add、commit、push、branch）並透過 GitHub Pages 部署靜態網頁。</li>
+            <li><strong>後端與程式預習：</strong>（請依實際情況填寫，例如：已開始預習 Python 基礎語法、資料結構或了解 RESTful API 概念）。</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 問題 3 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>3. 如果參與訓練，會怎麼安排時間？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p><strong>【投入狀態與財務規劃】</strong>說明目前為全職轉職（或離職規劃），已準備好未來半年至一年的生活預備金，每週可穩定投入 50 小時以上。</p>
+          <div class="table-wrapper">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>時段</th>
+                  <th>週一至週五（核心開發日）</th>
+                  <th>週六（複習與重構）</th>
+                  <th>週日（預習與調整）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>09:00 - 12:00</td>
+                  <td>觀看教材、實作當週指派任務</td>
+                  <td>整理本週技術債與程式重構</td>
+                  <td>休息與運動，維持體力</td>
+                </tr>
+                <tr>
+                  <td>13:30 - 18:00</td>
+                  <td>專注功能開發、排查 Bug</td>
+                  <td>撰寫技術筆記與每週進度報告</td>
+                  <td>預習下週課程主題與文件</td>
+                </tr>
+                <tr>
+                  <td>19:30 - 21:30</td>
+                  <td>參加線上會議、Discord 社群討論</td>
+                  <td>彈性緩衝時間</td>
+                  <td>規劃下週開發拆解清單</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <!-- 問題 4 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>4. 分享一件負面情緒經歷，如何處理？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p><strong>【事件背景與情緒衝擊】</strong>描述過去在工作或學習上遭遇重大挫折、進度卡關的具體情境。</p>
+          <p><strong>【拆解問題的行動】</strong>說明你如何先讓情緒降溫，接著將大問題拆解成可驗證的小步驟（類似 Debug 思維），逐一釐清原因並尋求資源解決。</p>
+          <p><strong>【最終反思】</strong>總結這次經驗如何提升你在面對未知錯誤時的抗壓性。</p>
+        </div>
+      </details>
+
+      <!-- 問題 5 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>5. 分享一個申請網頁開發的技術心得？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p><strong>【遇到的技術卡點】</strong>例如：在製作手風琴折疊動畫時，發現傳統使用固定 <code>max-height</code> 容易導致不同螢幕寬度下文字被裁切或動畫延遲；或是在手機版檢視時間表時出現水平捲軸。</p>
+          <p><strong>【排查與解決方案】</strong>透過 Chrome DevTools 檢查元素盒模型（Box Model）後，改用 CSS Grid 的 <code>grid-template-rows: 0fr</code> 過渡至 <code>1fr</code> 實現自適應高度動畫，並為表格外層加上 <code>overflow-x: auto</code> 確保行動裝置瀏覽體驗。</p>
+        </div>
+      </details>
+
+      <!-- 問題 6 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>6. 如何看待 AI 對軟體工程師的影響？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p>我認為 AI 大幅降低了基礎語法撰寫的門檻，但無法取代工程師對「系統架構設計、資料流規劃與真實業務邏輯拆解」的能力。</p>
+          <p>在學習上，我將 AI 視為 24 小時的導師，用來輔助理解錯誤訊息與檢視程式碼品質（但堅持不直接複製貼上未理解的程式碼）；在產品開發上，則將整合 LLM Structured Outputs 與版面解析技術作為未來開發「文件結構化平台」的核心競爭力。</p>
+        </div>
+      </details>
+
+      <!-- 問題 7 -->
+      <details class="accordion-item">
+        <summary class="accordion-trigger">
+          <span>7. 其他想要對我們說的事情？</span>
+          <span class="accordion-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="accordion-body">
+          <p>感謝老師與團隊設計出如此貼近業界實戰的訓練營。我已經做好全力以赴的準備，期待能加入這個高強度的同儕環境，嚴格執行每週進度報告，並在社群中積極與夥伴交流、共同成長。</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 你的名字. Built with Semantic HTML &amp; CSS Grid/Flexbox.</p>
+    </div>
+  </footer>
+</body>
+</html>
