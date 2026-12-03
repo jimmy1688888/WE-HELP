@@ -1,5 +1,3 @@
-@font-face{src:url(fonts/OpenSans_Condensed-Regular.ttf);
-font-family:OpenSans;}
 :root {
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
@@ -35,7 +33,7 @@ font-family:OpenSans;}
 }
 
 body {
-  font-family: OpenSans;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
   background-color: var(--bg-page);
   color: var(--text-primary);
   line-height: 1.7;
