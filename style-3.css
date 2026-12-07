@@ -1,0 +1,180 @@
+:root {
+  /* ===== 色彩：背景 ===== */
+  --bg-page: #f8fafc; /* 整頁底色 */
+  --bg-surface: #ffffff; /* 卡片、區塊表面 */
+  --bg-subtle: #f1f3f5; /* hover、表頭等低調強調 */
+
+  /* ===== 色彩：文字 ===== */
+  --text-primary: #0f172a; /* 標題、主要內容 */
+  --text-secondary: #475569; /* 副標、說明文字 */
+  --text-on-accent: #ffffff; /* 放在強調色背景上的文字（如主按鈕） */
+
+  /* ===== 色彩：強調色（品牌色） ===== */
+  --accent-color: #2563eb;
+  --accent-hover: #1d4ed8;
+
+  /* ===== 色彩：邊框 ===== */
+  --border-color: #e2e8f0;
+
+  /* ===== 字型 ===== */
+  --font-family-base:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC",
+    sans-serif;
+
+  /* ===== 字級（以 1rem = 16px 為基準） ===== */
+  --font-size-sm: 0.875rem; /* 14px：按鈕、頁尾、表格 */
+  --font-size-base: 1rem; /* 16px：內文 */
+  --font-size-md: 1.125rem; /* 18px：手風琴標題 */
+  --font-size-lg: 1.25rem; /* 20px：網站標題 */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+
+  --line-height-base: 1.7;
+
+  /* ===== 間距（4px 的倍數） ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ===== 圓角 ===== */
+  --radius-sm: 6px; /* 按鈕 */
+  --radius-md: 10px; /* 卡片、手風琴 */
+
+  /* ===== 陰影 ===== */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+  /* ===== 版面 ===== */
+  --container-max-width: 860px;
+  --border-width-accent: 4px; /* 介紹橫幅左側的強調邊框 */
+
+  /* ===== 動畫 ===== */
+  --transition-fast: 0.2s ease;
+
+  /* ===== 圖層順序 ===== */
+  --z-header: 10; /* 固定在頂端的 header */
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC",
+    sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.container {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* Header 區塊 */
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  padding: 20px;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.brand h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.subtitle {
+  font-size: 16px;
+}
+.header-actions {
+  font-size: 16px;
+  display: flex;
+}
+/* 主要內容區塊 */
+.main-content {
+  padding: 32px 20px 60px;
+}
+.intro-banner {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: var(--radius-md);
+  padding: 20px 40px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 28px;/*外部正下方的間距*/
+}
+.intro-banner h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.intro-banner p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+.qa-section{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.accordion-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.accordion-trigger {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 22px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.accordion-icon{
+    border: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+.accordion-body{
+    padding: 18px 22px;
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+.accordion-body p + p,
+.accordion-body ul,
+.accordion-body .table-wrapper {
+  margin-top: 12px;
+}
+
+.accordion-body ul {
+  padding-left: 20px;
+}
+
+.accordion-body li + li {
+  margin-top: 6px;
+}
